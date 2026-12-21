@@ -31,9 +31,7 @@ Imagine checking guests at a door. How do you know someone has already entered?
 - `std::adjacent_find` replaces a hand-written neighbour loop.
 
 ## Interview follow-ups
-1. Why is the hash set O(n) only *on average*? (Collisions: worst case O(n²).)
-2. Memory is tight and you may modify the input. What do you pick? (Sort in place.)
-3. When can brute force be fine? (Very small inputs.)
+[Explore all 68 interview follow-up questions](CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md).
 
 ## Run it
 ```bash
