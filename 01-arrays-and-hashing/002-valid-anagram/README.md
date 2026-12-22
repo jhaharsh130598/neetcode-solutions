@@ -100,7 +100,7 @@ For standalone compilation, include `<string>` and use `std::string` (or a suita
 
 ## Interview follow-ups
 
-Practice the questions in `VALID_ANAGRAM_INTERVIEW_QUESTIONS.md` once that file is added.
+Explore all **[75 Valid Anagram interview follow-up questions](VALID_ANAGRAM_INTERVIEW_QUESTIONS.md)**, from fundamentals to SDE-2/SDE-3 scenarios. Try them before checking your locally stored answer key.
 
 ## Run it
 
