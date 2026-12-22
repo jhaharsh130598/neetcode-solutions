@@ -1,50 +1,121 @@
-// Contains Duplicate: does any value appear more than once?
+// Problem: Contains Duplicate
 // Build: g++ -std=c++17 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
+
 #include <algorithm>
 #include <iostream>
 #include <unordered_set>
 #include <vector>
 
-// 1) Brute force: compare every pair.  Time O(n^2), extra space O(1)
-bool bruteForce(const std::vector<int>& nums) {
-    for (std::size_t i = 0; i < nums.size(); ++i)
-        for (std::size_t j = i + 1; j < nums.size(); ++j)
-            if (nums[i] == nums[j]) return true;
-    return false;
-}
+using namespace std;
 
-// 2) Sorting: equal values become neighbours.  Time O(n log n)
-//    Taken by value on purpose, so the caller's data is not reordered.
-bool sorting(std::vector<int> nums) {
-    std::sort(nums.begin(), nums.end());
-    return std::adjacent_find(nums.begin(), nums.end()) != nums.end();
-}
+class Solution {
+public:
 
-// 3) Hash set: remember what we have seen.  Average time O(n), space O(n)
-bool hashSet(const std::vector<int>& nums) {
-    std::unordered_set<int> seen;
-    seen.reserve(nums.size());  // avoids rehashing while we insert
-    for (const int x : nums)
-        if (!seen.insert(x).second) return true;  // false = already there
-    return false;
-}
+    // Approach 1: Brute Force
+    // Time: O(n^2)
+    // Space: O(1)
+    bool bruteForce(vector<int>& nums) {
+
+        for (int i = 0; i < static_cast<int>(nums.size()); i++) {
+
+            for (int j = i + 1; j < static_cast<int>(nums.size()); j++) {
+
+                if (nums[i] == nums[j]) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
+
+    // Approach 2: Sorting
+    // Time: O(n log n)
+    // Space: O(log n) for sorting stack (typical implementation)
+    // Note: Sorting modifies the input vector.
+    bool sorting(vector<int>& nums) {
+
+        sort(nums.begin(), nums.end());
+
+        for (int i = 0; i + 1 < static_cast<int>(nums.size()); i++) {
+
+            if (nums[i] == nums[i + 1]) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+
+    // Approach 3: Hash Set (Optimal)
+    // Time: O(n) average
+    // Space: O(n)
+    bool hasDuplicate(vector<int>& nums) {
+
+        unordered_set<int> seen;
+
+        for (int num : nums) {
+
+            // Insert returns a pair.
+            // .second is true if insertion succeeds.
+            // .second is false if num already exists.
+            if (!seen.insert(num).second) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+};
+
 
 int main() {
-    struct Case { std::vector<int> nums; bool expected; };
-    const std::vector<Case> cases{
+
+    Solution sol;
+
+    struct Case {
+        vector<int> nums;
+        bool expected;
+    };
+
+    vector<Case> cases = {
         {{1, 2, 3, 3}, true},
         {{1, 2, 3, 4}, false},
         {{}, false},
         {{7}, false},
         {{-1, 0, -1}, true},
+        {{1, 2, 3, 1}, true}
     };
 
     int failures = 0;
-    for (const auto& c : cases) {
-        if (bruteForce(c.nums) != c.expected) ++failures;
-        if (sorting(c.nums) != c.expected) ++failures;
-        if (hashSet(c.nums) != c.expected) ++failures;
+
+    for (const auto& test : cases) {
+
+        // Each approach gets its own copy because sorting modifies input.
+        vector<int> nums1 = test.nums;
+        vector<int> nums2 = test.nums;
+        vector<int> nums3 = test.nums;
+
+        if (sol.bruteForce(nums1) != test.expected) {
+            failures++;
+        }
+
+        if (sol.sorting(nums2) != test.expected) {
+            failures++;
+        }
+
+        if (sol.hasDuplicate(nums3) != test.expected) {
+            failures++;
+        }
     }
-    std::cout << (failures == 0 ? "All tests passed\n" : "Tests FAILED\n");
+
+    if (failures == 0) {
+        cout << "All tests passed" << endl;
+    } else {
+        cout << "Tests FAILED: " << failures << endl;
+    }
+
     return failures == 0 ? 0 : 1;
 }
