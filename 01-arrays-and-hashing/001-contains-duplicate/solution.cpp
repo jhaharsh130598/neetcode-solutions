@@ -15,10 +15,11 @@ public:
     // Time: O(n^2)
     // Space: O(1)
     bool bruteForce(vector<int>& nums) {
+        int n = nums.size();
 
-        for (int i = 0; i < static_cast<int>(nums.size()); i++) {
+        for (int i = 0; i < n; i++) {
 
-            for (int j = i + 1; j < static_cast<int>(nums.size()); j++) {
+            for (int j = i + 1; j < n; j++) {
 
                 if (nums[i] == nums[j]) {
                     return true;
@@ -38,7 +39,8 @@ public:
 
         sort(nums.begin(), nums.end());
 
-        for (int i = 0; i + 1 < static_cast<int>(nums.size()); i++) {
+        int n = nums.size();
+        for (int i = 0; i + 1 < n; i++) {
 
             if (nums[i] == nums[i + 1]) {
                 return true;
