@@ -17,10 +17,32 @@ Imagine checking guests at a door. How do you know someone has already entered?
 
 ## How to choose the approach
 
-- **Start with brute force:** compare every pair. Simple, but O(n²) in the worst case.
-- **If sorting is allowed:** sort and compare neighbours. O(n log n) time. The repository's sorting approach copies the input to preserve the original, using O(n) extra space.
-- **For the best average runtime:** use `unordered_set`. O(n) average time, O(n) extra space.
-- **If the input is already sorted:** check neighbours directly in O(n) time and O(1) extra space.
+- **Brute force:** Compare every pair. O(n²) time and O(1) space.
+  Useful for small inputs or when extra memory is restricted.
+
+- **Sorting:** Sort the array and compare adjacent elements.
+  O(n log n) time.
+  - In-place sorting: typically O(log n) auxiliary space;
+    modifies the original array.
+  - Sorting a copy: O(n) extra space; preserves the original array.
+
+- **Hash set (optimal average time):** Use `unordered_set` to track
+  previously seen elements. O(n) average time and O(n) space.
+  Best choice when fast duplicate detection is required and
+  additional memory is available.
+
+- **Already sorted input:** Compare adjacent elements directly.
+  O(n) time and O(1) extra space. No sorting required.
+
+### Important trade-off
+
+If the input must remain unchanged:
+- With sufficient memory: prefer `unordered_set` for O(n)
+  average time.
+- With limited memory: brute force provides O(1) extra space
+  at the cost of O(n²) time.
+- If O(n) extra memory is acceptable: sorting a copy is another
+  option, taking O(n log n) time.
 
 > If the input must remain unchanged and memory is limited, discuss the trade-off: hashing uses O(n) extra memory, while sorting a copy also needs O(n) memory. Sorting in place changes the input.
 
