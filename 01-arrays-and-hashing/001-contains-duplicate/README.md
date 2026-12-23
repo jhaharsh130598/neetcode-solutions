@@ -105,7 +105,7 @@ Explore all [68 interview follow-up questions](CONTAINS_DUPLICATE_INTERVIEW_QUES
 ## Run it
 
 ```bash
-g++ -std=c++17 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
+g++ -std=c++20 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
 ```
 
 The command compiles and runs the local test harness in `solution.cpp`. For an online-judge submission, use the `Solution` class without `main()`.

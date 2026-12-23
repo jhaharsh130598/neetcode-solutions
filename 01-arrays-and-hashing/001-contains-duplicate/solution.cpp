@@ -1,5 +1,5 @@
 // Problem: Contains Duplicate
-// Build: g++ -std=c++17 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
+// Build: g++ -std=c++20 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
 
 #include <algorithm>
 #include <iostream>

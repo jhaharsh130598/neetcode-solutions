@@ -121,7 +121,7 @@ A companion to `002-valid-anagram/solution.cpp`. Questions progress from brute f
 - [ ] I test empty, unequal-length, repeated-letter, and rearranged strings.
 - [ ] I can implement the optimal solution without notes.
 - [ ] I can explain the algorithm in 30–60 seconds.
-- [ ] My code compiles with `g++ -std=c++17 -O2 -Wall -Wextra`.
+- [ ] My code compiles with `g++ -std=c++20 -O2 -Wall -Wextra`.
 
 ## Suggested practice order
 

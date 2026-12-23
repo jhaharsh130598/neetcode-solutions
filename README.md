@@ -1,9 +1,9 @@
 # NeetCode 150 in C++ 🚀
 
-![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-2%2F150-6f42c1)
+![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
+![Progress](https://img.shields.io/badge/Progress-3%2F150-6f42c1)
 
-An actively growing collection of **NeetCode 150** solutions in C++17, with explanations that build from **brute force to optimal**.
+An actively growing collection of **NeetCode 150** solutions in **C++20**, with explanations that build from **brute force to optimal**.
 
 Each problem includes readable code, a quick revision guide, and interview follow-up questions for SDE-2/SDE-3 preparation.
 
@@ -19,12 +19,13 @@ Each problem includes readable code, a quick revision guide, and interview follo
 
 ## Progress
 
-**2 / 150 problems completed** · Arrays & Hashing: **2 problems**
+**3 / 150 problems documented** · Arrays & Hashing: **3 problems**
 
 | # | Problem | Difficulty | Topic | Walkthrough | C++ solution | Interview practice |
 |---|---|---|---|---|---|---|
 | 001 | Contains Duplicate | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/001-contains-duplicate/README.md) | [View](01-arrays-and-hashing/001-contains-duplicate/solution.cpp) | [68 follow-up questions](01-arrays-and-hashing/001-contains-duplicate/CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md) |
 | 002 | Valid Anagram | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/002-valid-anagram/README.md) | [View](01-arrays-and-hashing/002-valid-anagram/solution.cpp) | [75 follow-up questions](01-arrays-and-hashing/002-valid-anagram/VALID_ANAGRAM_INTERVIEW_QUESTIONS.md) |
+| 003 | Two Sum | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/003-two-sum/README.md) | [View](01-arrays-and-hashing/003-two-sum/solution.cpp) | [45 follow-up questions](01-arrays-and-hashing/003-two-sum/TWO_SUM_INTERVIEW_QUESTIONS.md) |
 
 ## Problem folder format
 
@@ -34,10 +35,14 @@ Each problem includes readable code, a quick revision guide, and interview follo
 │   ├── README.md
 │   ├── solution.cpp
 │   └── CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md
-└── 002-valid-anagram/
+├── 002-valid-anagram/
+│   ├── README.md
+│   ├── solution.cpp
+│   └── VALID_ANAGRAM_INTERVIEW_QUESTIONS.md
+└── 003-two-sum/
     ├── README.md
     ├── solution.cpp
-    └── VALID_ANAGRAM_INTERVIEW_QUESTIONS.md
+    └── TWO_SUM_INTERVIEW_QUESTIONS.md
 ```
 
 | File | Purpose |
@@ -51,7 +56,7 @@ Each problem includes readable code, a quick revision guide, and interview follo
 From any problem directory:
 
 ```bash
-g++ -std=c++17 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
+g++ -std=c++20 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
 ```
 
 For online-judge submission, use the required `Solution` class and method without the local `main()` test harness.

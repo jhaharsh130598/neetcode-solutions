@@ -1,5 +1,5 @@
 // 002 - Valid Anagram (NeetCode / LeetCode 242)
-// Build: g++ -std=c++17 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
+// Build: g++ -std=c++20 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
 // Assumption for the frequency-array approach: lowercase English letters a-z.
 #include <algorithm>
 #include <iostream>
