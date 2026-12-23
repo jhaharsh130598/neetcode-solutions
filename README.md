@@ -1,7 +1,7 @@
 # NeetCode 150 in C++ 🚀
 
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-3%2F150-6f42c1)
+![Progress](https://img.shields.io/badge/Progress-4%2F150-6f42c1)
 
 An actively growing collection of **NeetCode 150** solutions in **C++20**, with explanations that build from **brute force to optimal**.
 
@@ -19,39 +19,57 @@ Each problem includes readable code, a quick revision guide, and interview follo
 
 ## Progress
 
-**3 / 150 problems documented** · Arrays & Hashing: **3 problems**
+**4 / 150 problems documented** · Arrays & Hashing: **4 problems**
 
-| # | Problem | Difficulty | Topic | Walkthrough | C++ solution | Interview practice |
+| # | Problem | Difficulty | Topic | Walkthrough | C++ Solution | Interview Practice |
 |---|---|---|---|---|---|---|
-| 001 | Contains Duplicate | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/001-contains-duplicate/README.md) | [View](01-arrays-and-hashing/001-contains-duplicate/solution.cpp) | [68 follow-up questions](01-arrays-and-hashing/001-contains-duplicate/CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md) |
-| 002 | Valid Anagram | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/002-valid-anagram/README.md) | [View](01-arrays-and-hashing/002-valid-anagram/solution.cpp) | [75 follow-up questions](01-arrays-and-hashing/002-valid-anagram/VALID_ANAGRAM_INTERVIEW_QUESTIONS.md) |
-| 003 | Two Sum | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/003-two-sum/README.md) | [View](01-arrays-and-hashing/003-two-sum/solution.cpp) | [45 follow-up questions](01-arrays-and-hashing/003-two-sum/TWO_SUM_INTERVIEW_QUESTIONS.md) |
+| 001 | Contains Duplicate | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/001-contains-duplicate/README.md) | [View](01-arrays-and-hashing/001-contains-duplicate/solution.cpp) | [68 Questions](01-arrays-and-hashing/001-contains-duplicate/CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md) |
+| 002 | Valid Anagram | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/002-valid-anagram/README.md) | [View](01-arrays-and-hashing/002-valid-anagram/solution.cpp) | [75 Questions](01-arrays-and-hashing/002-valid-anagram/VALID_ANAGRAM_INTERVIEW_QUESTIONS.md) |
+| 003 | Two Sum | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/003-two-sum/README.md) | [View](01-arrays-and-hashing/003-two-sum/solution.cpp) | [45 Questions](01-arrays-and-hashing/003-two-sum/TWO_SUM_INTERVIEW_QUESTIONS.md) |
+| 004 | Group Anagrams | Medium | Arrays & Hashing | [Read](01-arrays-and-hashing/004-group-anagrams/README.md) | [View](01-arrays-and-hashing/004-group-anagrams/solution.cpp) | [45 Questions](01-arrays-and-hashing/004-group-anagrams/GROUP_ANAGRAMS_INTERVIEW_QUESTIONS.md) |
 
-## Problem folder format
+## Problem Folder Structure
 
 ```text
-01-arrays-and-hashing/
-├── 001-contains-duplicate/
-│   ├── README.md
-│   ├── solution.cpp
-│   └── CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md
-├── 002-valid-anagram/
-│   ├── README.md
-│   ├── solution.cpp
-│   └── VALID_ANAGRAM_INTERVIEW_QUESTIONS.md
-└── 003-two-sum/
-    ├── README.md
-    ├── solution.cpp
-    └── TWO_SUM_INTERVIEW_QUESTIONS.md
+neetcode-solutions/
+│
+├── README.md
+├── .gitignore
+│
+└── 01-arrays-and-hashing/
+    │
+    ├── 001-contains-duplicate/
+    │   ├── README.md
+    │   ├── solution.cpp
+    │   └── CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md
+    │
+    ├── 002-valid-anagram/
+    │   ├── README.md
+    │   ├── solution.cpp
+    │   └── VALID_ANAGRAM_INTERVIEW_QUESTIONS.md
+    │
+    ├── 003-two-sum/
+    │   ├── README.md
+    │   ├── solution.cpp
+    │   └── TWO_SUM_INTERVIEW_QUESTIONS.md
+    │
+    └── 004-group-anagrams/
+        ├── README.md
+        ├── solution.cpp
+        └── GROUP_ANAGRAMS_INTERVIEW_QUESTIONS.md
 ```
+
+## What Each File Contains
 
 | File | Purpose |
 |---|---|
-| `README.md` | Problem, intuition, approach comparison, dry run, **optimal solution**, complexity and edge cases |
-| `solution.cpp` | Brute force through optimal implementations, plus local tests |
-| `*_INTERVIEW_QUESTIONS.md` | Numbered, checkbox-based follow-ups from fundamentals to advanced |
+| `README.md` | Problem explanation, intuition, approach comparison, dry run, optimal solution, complexity, and edge cases |
+| `solution.cpp` | Brute-force to optimal implementations with local test cases |
+| `*_INTERVIEW_QUESTIONS.md` | Numbered interview follow-ups with checkboxes, from fundamentals to advanced concepts |
 
-## Build and run
+## Build and Run
+
+All solutions use **C++20**.
 
 From any problem directory:
 
@@ -59,13 +77,44 @@ From any problem directory:
 g++ -std=c++20 -O2 -Wall -Wextra solution.cpp -o solution && ./solution
 ```
 
+Expected output when all local tests pass:
+
+```text
+All tests passed
+```
+
 For online-judge submission, use the required `Solution` class and method without the local `main()` test harness.
 
-## Learning goals
+## Learning Goals
 
-- Explain **why** an approach works, not just memorize its code.
-- Compare time and auxiliary-space complexity, including copies and input mutation.
-- Recognize when sorting, hashing, two pointers, or another pattern is appropriate.
-- Handle edge cases and explain trade-offs clearly in interviews.
+- Explain **why** an approach works, rather than memorizing code.
+- Understand the progression from brute force to optimal solutions.
+- Compare time and auxiliary-space complexity.
+- Recognize when sorting, hashing, two pointers, sliding windows, or other patterns are appropriate.
+- Understand important C++20 STL concepts.
+- Handle edge cases and explain trade-offs clearly.
+- Implement optimal solutions independently.
+- Prepare for SDE-2/SDE-3 technical interviews.
 
-> Answer keys are kept locally, outside this public repository, so readers can practice without spoilers.
+## Interview Preparation Roadmap
+
+**Primary goal:** Complete Blind 75 within 8 weeks.
+
+**Long-term goal:** Complete the remaining NeetCode 150 problems after the initial interview-preparation phase.
+
+For every problem:
+
+1. Understand the requirements and constraints.
+2. Identify the brute-force approach.
+3. Explore intermediate optimizations.
+4. Implement the optimal solution.
+5. Analyze time and space complexity.
+6. Practice interview follow-up questions.
+7. Update the GitHub repository.
+8. Revisit the problem during revision.
+
+> **Note:** Interview answer keys are maintained locally, outside this public repository, so readers can practice without spoilers.
+
+---
+
+**Learn the pattern. Understand the trade-offs. Write the code independently.**
