@@ -28,7 +28,9 @@ Each problem includes readable code, a quick revision guide, and interview follo
 | 003 | Two Sum | Easy | Arrays & Hashing | [Read](01-arrays-and-hashing/003-two-sum/README.md) | [View](01-arrays-and-hashing/003-two-sum/solution.cpp) | [45 Questions](01-arrays-and-hashing/003-two-sum/TWO_SUM_INTERVIEW_QUESTIONS.md) |
 | 004 | Group Anagrams | Medium | Arrays & Hashing | [Read](01-arrays-and-hashing/004-group-anagrams/README.md) | [View](01-arrays-and-hashing/004-group-anagrams/solution.cpp) | [45 Questions](01-arrays-and-hashing/004-group-anagrams/GROUP_ANAGRAMS_INTERVIEW_QUESTIONS.md) |
 
-## Problem Folder Structure
+## Repository Structure
+
+The repository is organized by NeetCode topic. Each problem follows a consistent three-file structure.
 
 ```text
 neetcode-solutions/
@@ -36,28 +38,28 @@ neetcode-solutions/
 ├── README.md
 ├── .gitignore
 │
-└── 01-arrays-and-hashing/
+└── <topic-category>/
     │
-    ├── 001-contains-duplicate/
-    │   ├── README.md
-    │   ├── solution.cpp
-    │   └── CONTAINS_DUPLICATE_INTERVIEW_QUESTIONS.md
-    │
-    ├── 002-valid-anagram/
-    │   ├── README.md
-    │   ├── solution.cpp
-    │   └── VALID_ANAGRAM_INTERVIEW_QUESTIONS.md
-    │
-    ├── 003-two-sum/
-    │   ├── README.md
-    │   ├── solution.cpp
-    │   └── TWO_SUM_INTERVIEW_QUESTIONS.md
-    │
-    └── 004-group-anagrams/
+    └── <problem-number>-<problem-name>/
         ├── README.md
         ├── solution.cpp
-        └── GROUP_ANAGRAMS_INTERVIEW_QUESTIONS.md
+        └── <PROBLEM_NAME>_INTERVIEW_QUESTIONS.md
 ```
+
+### File Organization
+
+| File | Purpose |
+|---|---|
+| `README.md` | Problem explanation, intuition, approach comparison, dry run, optimal solution, complexity, and edge cases |
+| `solution.cpp` | Brute-force to optimal implementations with local test cases |
+| `*_INTERVIEW_QUESTIONS.md` | Progressive interview questions with checkboxes, from fundamentals to advanced topics |
+
+### Naming Convention
+
+- **Topic directory:** `01-arrays-and-hashing`, `02-two-pointers`, etc.
+- **Problem directory:** `001-contains-duplicate`, `002-valid-anagram`, etc.
+- **Language standard:** C++20
+- **Answer keys:** Maintained locally, outside the public repository.
 
 ## What Each File Contains
 
